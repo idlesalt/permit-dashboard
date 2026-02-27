@@ -1,0 +1,4 @@
+streamlit>=1.30.0
+pandas>=2.0.0
+# Uncomment when ready for Salesforce integration:
+# simple-salesforce>=1.12.0
